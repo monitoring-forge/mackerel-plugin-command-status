@@ -115,3 +115,13 @@ mkr plugin install monitoring-forge/mackerel-plugin-command-status
 ## License
 
 MIT
+
+## Verify release archives
+
+Verify the build provenance of a downloaded release archive with the GitHub CLI:
+
+```sh
+gh attestation verify mackerel-plugin-command-status_linux_amd64.zip --repo monitoring-forge/mackerel-plugin-command-status
+```
+
+Use the downloaded archive name for other platforms. Attestations are available for releases published after this workflow was introduced.
